@@ -119,6 +119,78 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &401175176
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 401175177}
+  - component: {fileID: 401175179}
+  - component: {fileID: 401175178}
+  m_Layer: 5
+  m_Name: AppManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &401175177
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 401175176}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1.3333334, y: 1.3333334, z: 1.3333334}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 937.5, y: 90}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &401175178
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 401175176}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 070ffd1f99219c941bc082f5d4efe123, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScreenSwitcher
+  campaignView: {fileID: 1795883406}
+  dungeonView: {fileID: 987577101}
+  partyView: {fileID: 691086832}
+  settingsView: {fileID: 1749873948}
+  campaignTabBg: {fileID: 0}
+  dungeonTabBg: {fileID: 0}
+  partyTabBg: {fileID: 0}
+  settingsTabBg: {fileID: 0}
+  activeColor: {r: 0.55, g: 0.35, b: 0.14, a: 1}
+  inactiveColor: {r: 0.2, g: 0.14, b: 0.1, a: 1}
+--- !u!114 &401175179
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 401175176}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 70e1309ab66ec044093ea96a5a1e3172, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TopHudController
+  goldText: {fileID: 1326586551}
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
@@ -605,6 +677,11 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 640760157}
   m_CullTransparentMesh: 1
+--- !u!1 &691086832 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4470180723779272981, guid: 8a6494860e8a5e448984193c7d96d91b, type: 3}
+  m_PrefabInstance: {fileID: 8743078572014529518}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &693861853
 GameObject:
   m_ObjectHideFlags: 0
@@ -863,7 +940,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 907399453}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 401175178}
+        m_TargetAssemblyTypeName: ScreenSwitcher, Assembly-CSharp
+        m_MethodName: ShowCampaign
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 1
 --- !u!114 &907399453
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -984,7 +1073,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 935303623}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 401175178}
+        m_TargetAssemblyTypeName: ScreenSwitcher, Assembly-CSharp
+        m_MethodName: ShowParty
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 1
 --- !u!114 &935303623
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1023,6 +1124,11 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 935303620}
   m_CullTransparentMesh: 1
+--- !u!1 &987577101 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5009351956894184512, guid: 0892b617281d8e443ab5a6139f916560, type: 3}
+  m_PrefabInstance: {fileID: 7746226151464986956}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1146283920
 GameObject:
   m_ObjectHideFlags: 0
@@ -1105,7 +1211,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
   m_Color: {r: 0.15294118, g: 0.101960786, b: 0.07058824, a: 1}
-  m_RaycastTarget: 1
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -1243,7 +1349,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
   m_AnchoredPosition: {x: 40, y: 0}
-  m_SizeDelta: {x: 360, y: 0}
+  m_SizeDelta: {x: 360, y: 50}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &1326586551
 MonoBehaviour:
@@ -1429,7 +1535,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1392195092}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 401175178}
+        m_TargetAssemblyTypeName: ScreenSwitcher, Assembly-CSharp
+        m_MethodName: ShowDungeon
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 1
 --- !u!114 &1392195092
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1687,7 +1805,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1601471989}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 401175178}
+        m_TargetAssemblyTypeName: ScreenSwitcher, Assembly-CSharp
+        m_MethodName: ShowSettings
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 1
 --- !u!114 &1601471989
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1726,6 +1856,16 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1601471986}
   m_CullTransparentMesh: 1
+--- !u!1 &1749873948 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6110391822645863274, guid: f0b7335768cab494b9c127e31a2b7d55, type: 3}
+  m_PrefabInstance: {fileID: 4629225209406386189}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1795883406 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3970629950338804863, guid: 1a6cfbb3db324b04396f571bf05d2719, type: 3}
+  m_PrefabInstance: {fileID: 609373541797340609}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2060355700
 GameObject:
   m_ObjectHideFlags: 0
@@ -2023,6 +2163,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2125404722}
+  - component: {fileID: 2125404723}
   m_Layer: 5
   m_Name: SafeArea
   m_TagString: Untagged
@@ -2052,6 +2193,18 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &2125404723
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2125404721}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a7502770beccd040b7bc34185aded7b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SafeAreaFitter
 --- !u!1001 &609373541797340609
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2479,4 +2632,5 @@ SceneRoots:
   - {fileID: 619394802}
   - {fileID: 519420032}
   - {fileID: 1244738917}
+  - {fileID: 401175177}
   - {fileID: 581221168}

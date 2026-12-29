@@ -5,7 +5,7 @@ using System.Collections.Generic;
 public class GameSaveData
 {
     public int saveVersion = 1;
-    public int gold = 120;
+    public int gold = 100;
     public int currentStage = 1;
     public int maxStage = 1;
     public bool firstBossCleared = false;
@@ -18,7 +18,7 @@ public class GameSaveData
         return new GameSaveData
         {
             saveVersion = 1,
-            gold = 120,
+            gold = 100,
             currentStage = 1,
             maxStage = 1,
             firstBossCleared = false,

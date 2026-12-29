@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 070ffd1f99219c941bc082f5d4efe123
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - campaignView: {fileID: 3970629950338804863, guid: 1a6cfbb3db324b04396f571bf05d2719, type: 3}
+  - dungeonView: {fileID: 5009351956894184512, guid: 0892b617281d8e443ab5a6139f916560, type: 3}
+  - partyView: {fileID: 4470180723779272981, guid: 8a6494860e8a5e448984193c7d96d91b, type: 3}
+  - settingsView: {fileID: 6110391822645863274, guid: f0b7335768cab494b9c127e31a2b7d55, type: 3}
+  - campaignTabBg: {instanceID: 0}
+  - dungeonTabBg: {instanceID: 0}
+  - partyTabBg: {instanceID: 0}
+  - settingsTabBg: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
