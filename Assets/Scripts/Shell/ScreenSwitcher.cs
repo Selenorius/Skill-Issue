@@ -50,6 +50,7 @@ public class ScreenSwitcher : MonoBehaviour
     /// </summary>
     private void SwitchTo(GameObject activeScreen, Image activeTab, string screenName)
     {
+        AudioManager.Instance?.PlayClick();
         try
         {
             SetScreenActive(campaignView, activeScreen == campaignView, "CampaignView");

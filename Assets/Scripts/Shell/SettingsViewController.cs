@@ -262,6 +262,7 @@ public class SettingsViewController : MonoBehaviour
 
     private void OnToggleSfxMute()
     {
+        AudioManager.Instance?.PlayClick();
         try
         {
             GameSettingsData settings = SaveManager.Data.settings;
@@ -293,6 +294,7 @@ public class SettingsViewController : MonoBehaviour
 
     private void OnToggleBgmMute()
     {
+        AudioManager.Instance?.PlayClick();
         try
         {
             GameSettingsData settings = SaveManager.Data.settings;
@@ -324,9 +326,21 @@ public class SettingsViewController : MonoBehaviour
 
     // ---------- Text Size Handlers ----------
 
-    private void OnSelectSmallText() => SetTextSize("sm");
-    private void OnSelectMediumText() => SetTextSize("md");
-    private void OnSelectLargeText() => SetTextSize("lg");
+    private void OnSelectSmallText()
+    {
+        SetTextSize("sm"); 
+        AudioManager.Instance?.PlayClick();
+    }
+    private void OnSelectMediumText()
+    {
+        SetTextSize("md");
+        AudioManager.Instance?.PlayClick();
+    }
+    private void OnSelectLargeText()
+    {
+        SetTextSize("lg");
+        AudioManager.Instance?.PlayClick();
+    }
 
     private void SetTextSize(string sizeKey)
     {
@@ -346,6 +360,8 @@ public class SettingsViewController : MonoBehaviour
 
     private void OnResetButtonClicked()
     {
+        AudioManager.Instance?.PlayClick();
+
         if (resetConfirmPanel == null)
         {
             Debug.LogWarning($"[SettingsViewController] 'resetConfirmPanel' is not assigned on {name}. Assign a confirmation panel before allowing resets.");
@@ -358,6 +374,8 @@ public class SettingsViewController : MonoBehaviour
 
     private void OnCancelResetClicked()
     {
+        AudioManager.Instance?.PlayClick();
+
         if (resetConfirmPanel != null)
         {
             resetConfirmPanel.SetActive(false);
@@ -366,6 +384,8 @@ public class SettingsViewController : MonoBehaviour
 
     private void OnConfirmResetClicked()
     {
+        AudioManager.Instance?.PlayClick();
+
         try
         {
             if (resetConfirmPanel != null)
